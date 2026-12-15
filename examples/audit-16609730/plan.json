@@ -1,0 +1,1277 @@
+{
+ "retracted_work": {
+  "pmid": "16609730",
+  "doi": "10.1371/journal.ppat.0020025",
+  "title": "Identification of a novel Gammaretrovirus in prostate tumors of patients homozygous for R462Q RNASEL variant.",
+  "retraction_date": "2012-09-18",
+  "evidence": [
+   "PubMed/Europe PMC: 'Retracted Publication'",
+   "Crossref/Retraction Watch: retraction",
+   "Crossref (publisher): retraction"
+  ],
+  "notice": "Europe PMC open-access full text (PMC3445601)",
+  "text": "open-access full text (PMC1434790)"
+ },
+ "citing_papers": [
+  {
+   "id": "D01",
+   "source": "PMC4174252",
+   "year": "2014",
+   "title": "Gammaretroviral pol sequences act in cis to direct polysome loading and NXF1/NXT-dependent protein production by gag-encoded RNA",
+   "reference_label": "26",
+   "paragraphs": 67,
+   "cited_in": [
+    "D01-P018"
+   ]
+  },
+  {
+   "id": "D02",
+   "source": "PMC5439170",
+   "year": "2017",
+   "title": "XMRV and Public Health: The Retroviral Genome Is Not a Suitable Template for Diagnostic PCR, and Its Association with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Appears Unreliable",
+   "reference_label": "12",
+   "paragraphs": 39,
+   "cited_in": [
+    "D02-P006",
+    "D02-P013"
+   ]
+  },
+  {
+   "id": "D03",
+   "source": "PMC5342076",
+   "year": "2016",
+   "title": "Gamma-interferon-inducible, lysosome/endosome-localized thiolreductase, GILT, has anti-retroviral activity and its expression is counteracted by HIV-1",
+   "reference_label": "19",
+   "paragraphs": 66,
+   "cited_in": [
+    "D03-P014",
+    "D03-P052"
+   ]
+  },
+  {
+   "id": "D04",
+   "source": "PMC4700873",
+   "year": "2015",
+   "title": "Xenotropic Murine Leukemia Virus-Related Virus and RNase L R462Q Variants in Iranian Patients With Sporadic Prostate Cancer",
+   "reference_label": "19",
+   "paragraphs": 36,
+   "cited_in": [
+    "D04-P009",
+    "D04-P015",
+    "D04-P031"
+   ]
+  },
+  {
+   "id": "D05",
+   "source": "PMC4236736",
+   "year": "2014",
+   "title": "No association found between the detection of either xenotropic murine leukemia virus-related virus or polytropic murine leukemia virus and chronic fatigue syndrome in a blinded, multi-site, prospective study by the establishment and use of the SolveCFS BioBank",
+   "reference_label": "26",
+   "paragraphs": 38,
+   "cited_in": [
+    "D05-P014"
+   ]
+  },
+  {
+   "id": "D06",
+   "source": "PMC7398426",
+   "year": "2020",
+   "title": "Fake Science: XMRV, COVID-19, and the Toxic Legacy of Dr. Judy Mikovits",
+   "reference_label": "3",
+   "paragraphs": 21,
+   "cited_in": [
+    "D06-P004"
+   ]
+  },
+  {
+   "id": "D07",
+   "source": "PMC4460021",
+   "year": "2015",
+   "title": "Identification of Pathogen Signatures in Prostate Cancer Using RNA-seq",
+   "reference_label": "26",
+   "paragraphs": 49,
+   "cited_in": [
+    "D07-P009"
+   ]
+  },
+  {
+   "id": "D08",
+   "source": "PMC3950186",
+   "year": "2014",
+   "title": "Detection of Viral Proteins in Human Cells Lines by Xeno-Proteomics: Elimination of the Last Valid Excuse for Not Testing Every Cellular Proteome Dataset for Viral Proteins",
+   "reference_label": "14",
+   "paragraphs": 33,
+   "cited_in": [
+    "D08-P006"
+   ]
+  },
+  {
+   "id": "D09",
+   "source": "PMC8036441",
+   "year": "2021",
+   "title": "Quercetin and Its Nano-Scale Delivery Systems in Prostate Cancer Therapy: Paving the Way for Cancer Elimination and Reversing Chemoresistance",
+   "reference_label": "25",
+   "paragraphs": 53,
+   "cited_in": [
+    "D09-P012"
+   ]
+  },
+  {
+   "id": "D10",
+   "source": "PMC4172075",
+   "year": "2014",
+   "title": "Metagenomic Assay for Identification of Microbial Pathogens in Tumor Tissues",
+   "reference_label": "40",
+   "paragraphs": 52,
+   "cited_in": []
+  },
+  {
+   "id": "D11",
+   "source": "PMC6363603",
+   "year": "2019",
+   "title": "If this is true, what does it imply? How end-user antibody validation facilitates insights into biology and disease",
+   "reference_label": "55",
+   "paragraphs": 50,
+   "cited_in": [
+    "D11-P020"
+   ]
+  },
+  {
+   "id": "D12",
+   "source": "PMC6497009",
+   "year": "2019",
+   "title": "Epidemiology of Prostate Cancer",
+   "reference_label": "59",
+   "paragraphs": 136,
+   "cited_in": [
+    "D12-P035"
+   ]
+  },
+  {
+   "id": "D13",
+   "source": "PMC6142885",
+   "year": "2018",
+   "title": "A Survey on Human T-cell Lymphotropic Virus Type 1 (HTLV-1) and Xenotropic Murine Leukemia Virus-Related Virus (XMRV) Coinfection in Tehran, Iran",
+   "reference_label": "28",
+   "paragraphs": 34,
+   "cited_in": [
+    "D13-P027"
+   ]
+  },
+  {
+   "id": "D14",
+   "source": "PMC3979645",
+   "year": "2014",
+   "title": "The Use of Preliminary Scientific Evidence in Public Health: A Case Study of XMRV",
+   "reference_label": "7",
+   "paragraphs": 26,
+   "cited_in": [
+    "D14-P009"
+   ]
+  },
+  {
+   "id": "D15",
+   "source": "PMC4865503",
+   "year": "2016",
+   "title": "Strategies for Human Tumor Virus Discoveries: From Microscopic Observation to Digital Transcriptome Subtraction",
+   "reference_label": "70",
+   "paragraphs": 26,
+   "cited_in": [
+    "D15-P010"
+   ]
+  },
+  {
+   "id": "D16",
+   "source": "PMC10380833",
+   "year": "2023",
+   "title": "Mechanism of Androgen-Independent Stromal Proliferation in Benign Prostatic Hyperplasia",
+   "reference_label": "92",
+   "paragraphs": 38,
+   "cited_in": [
+    "D16-P025"
+   ]
+  },
+  {
+   "id": "D17",
+   "source": "PMC6167797",
+   "year": "2018",
+   "title": "Chronic viral infections in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)",
+   "reference_label": "117",
+   "paragraphs": 68,
+   "cited_in": [
+    "D17-P032"
+   ]
+  },
+  {
+   "id": "D18",
+   "source": "PMC5341860",
+   "year": "2016",
+   "title": "Association between germline homeobox B13 (HOXB13) G84E allele and prostate cancer susceptibility: a meta-analysis and trial sequential analysis",
+   "reference_label": "6",
+   "paragraphs": 33,
+   "cited_in": [
+    "D18-P002"
+   ]
+  },
+  {
+   "id": "D19",
+   "source": "PMC3974770",
+   "year": "2014",
+   "title": "RNASEL and MIR146A SNP-SNP Interaction as a Susceptibility Factor for Non-Melanoma Skin Cancer",
+   "reference_label": "47",
+   "paragraphs": 29,
+   "cited_in": [
+    "D19-P022"
+   ]
+  },
+  {
+   "id": "D20",
+   "source": "PMC11432233",
+   "year": "2024",
+   "title": "The Furin Protease Dependence and Antiviral GBP2 Sensitivity of Murine Leukemia Virus Infection Are Determined by the Amino Acid Sequence at the Envelope Glycoprotein Cleavage Site",
+   "reference_label": "47",
+   "paragraphs": 41,
+   "cited_in": [
+    "D20-P011"
+   ]
+  },
+  {
+   "id": "D21",
+   "source": "PMC3274504",
+   "year": "2012",
+   "title": "Virus Identification in Unknown Tropical Febrile Illness Cases Using Deep Sequencing",
+   "reference_label": "18",
+   "paragraphs": 50,
+   "cited_in": [
+    "D21-P006"
+   ]
+  },
+  {
+   "id": "D22",
+   "source": "PMC7097291",
+   "year": "2012",
+   "title": "What can academia learn from XMRV studies?",
+   "reference_label": "2",
+   "paragraphs": 4,
+   "cited_in": [
+    "D22-P002"
+   ]
+  },
+  {
+   "id": "D23",
+   "source": "PMC3245923",
+   "year": "2012",
+   "title": "Biochemical, inhibition and inhibitor resistance studies of xenotropic murine leukemia virus-related virus reverse transcriptase",
+   "reference_label": "1",
+   "paragraphs": 54,
+   "cited_in": [
+    "D23-P002",
+    "D23-P022",
+    "D23-P045"
+   ]
+  },
+  {
+   "id": "D24",
+   "source": "PMC4226024",
+   "year": "2013",
+   "title": "Lack of evidence for retroviral infections formerly related to chronic fatigue in Spanish Fibromyalgia patients",
+   "reference_label": "44",
+   "paragraphs": 57,
+   "cited_in": [
+    "D24-P021",
+    "D24-P046",
+    "D24-P048"
+   ]
+  },
+  {
+   "id": "D25",
+   "source": "PMC3278456",
+   "year": "2012",
+   "title": "Absence of XMRV in Peripheral Blood Mononuclear Cells of ARV-Treatment Naïve HIV-1 Infected and HIV-1/HCV Coinfected Individuals and Blood Donors",
+   "reference_label": "1",
+   "paragraphs": 38,
+   "cited_in": [
+    "D25-P004",
+    "D25-P005",
+    "D25-P030"
+   ]
+  },
+  {
+   "id": "D26",
+   "source": "PMC3304419",
+   "year": "2012",
+   "title": "No evidence for the involvement of XMRV or MCV in the pathogenesis of breast cancer",
+   "reference_label": "61",
+   "paragraphs": 23,
+   "cited_in": [
+    "D26-P006",
+    "D26-P011",
+    "D26-P018"
+   ]
+  },
+  {
+   "id": "D27",
+   "source": "PMC3684831",
+   "year": "2013",
+   "title": "Identification of a New Cyclovirus in Cerebrospinal Fluid of Patients with Acute Central Nervous System Infections",
+   "reference_label": "25",
+   "paragraphs": 47,
+   "cited_in": [
+    "D27-P029"
+   ]
+  },
+  {
+   "id": "D28",
+   "source": "PMC3250474",
+   "year": "2012",
+   "title": "Long-Term Infection and Vertical Transmission of a Gammaretrovirus in a Foreign Host Species",
+   "reference_label": "22",
+   "paragraphs": 27,
+   "cited_in": [
+    "D28-P004",
+    "D28-P013"
+   ]
+  },
+  {
+   "id": "D29",
+   "source": "PMC3603208",
+   "year": "2013",
+   "title": "Toxoplasmosis and Polygenic Disease Susceptibility Genes: Extensive Toxoplasma gondii Host/Pathogen Interactome Enrichment in Nine Psychiatric or Neurological Disorders",
+   "reference_label": "197",
+   "paragraphs": 63,
+   "cited_in": [
+    "D29-P050"
+   ]
+  },
+  {
+   "id": "D30",
+   "source": "PMC3683812",
+   "year": "2013",
+   "title": "Infection of Xenotransplanted Human Cell Lines by Murine Retroviruses: A Lesson Brought Back to Light by XMRV",
+   "reference_label": "48",
+   "paragraphs": 20,
+   "cited_in": [
+    "D30-P003"
+   ]
+  },
+  {
+   "id": "D31",
+   "source": "PMC3564811",
+   "year": "2013",
+   "title": "Complete Genome Sequences of New Xenotropic Murine Leukemia Viruses from the Senescence-Accelerated Mouse (SAM): Molecular and Phylogenetic Analyses",
+   "reference_label": "36",
+   "paragraphs": 23,
+   "cited_in": [
+    "D31-P022"
+   ]
+  },
+  {
+   "id": "D32",
+   "source": "PMC4008767",
+   "year": "2014",
+   "title": "The saga of XMRV: a virus that infects human cells but is not a human virus",
+   "reference_label": "25",
+   "paragraphs": 22,
+   "cited_in": [
+    "D32-P010",
+    "D32-P013",
+    "D32-P015",
+    "D32-P020"
+   ]
+  },
+  {
+   "id": "D33",
+   "source": "PMC4433726",
+   "year": "2014",
+   "title": "The TP53 Codon 72 Polymorphism and Risk of Sporadic Prostate Cancer among Iranian Patients",
+   "reference_label": "9",
+   "paragraphs": 29,
+   "cited_in": [
+    "D33-P005"
+   ]
+  },
+  {
+   "id": "D34",
+   "source": "PMC3560155",
+   "year": "2013",
+   "title": "No association between XMRV or related gammaretroviruses in Australian prostate cancer patients",
+   "reference_label": "2",
+   "paragraphs": 41,
+   "cited_in": [
+    "D34-P005",
+    "D34-P006",
+    "D34-P025",
+    "D34-P027",
+    "D34-P030"
+   ]
+  },
+  {
+   "id": "D35",
+   "source": "PMC3711054",
+   "year": "2013",
+   "title": "Infection with retroviral vectors leads to perturbed DNA replication increasing vector integrations into fragile sites",
+   "reference_label": "20",
+   "paragraphs": 34,
+   "cited_in": [
+    "D35-P005"
+   ]
+  },
+  {
+   "id": "D36",
+   "source": "PMC3563072",
+   "year": "2013",
+   "title": "In Vitro Assessment of the Inflammatory Breast Cancer Cell Line SUM 149: Discovery of 2 Single Nucleotide Polymorphisms in the RNase L Gene",
+   "reference_label": "32",
+   "paragraphs": 43,
+   "cited_in": [
+    "D36-P009"
+   ]
+  },
+  {
+   "id": "D37",
+   "source": "PMC3681559",
+   "year": "2013",
+   "title": "Xenotropic MLV envelope proteins induce tumor cells to secrete factors that promote the formation of immature blood vessels",
+   "reference_label": "36",
+   "paragraphs": 38,
+   "cited_in": [
+    "D37-P028"
+   ]
+  },
+  {
+   "id": "D38",
+   "source": "PMC7102788",
+   "year": "2013",
+   "title": "Virus discovery: one step beyond",
+   "reference_label": "33",
+   "paragraphs": 21,
+   "cited_in": [
+    "D38-P012"
+   ]
+  },
+  {
+   "id": "D39",
+   "source": "PMC3772927",
+   "year": "2013",
+   "title": "Utilization of Replication-Competent XMRV Reporter-Viruses Reveals Severe Viral Restriction in Primary Human Cells",
+   "reference_label": "1",
+   "paragraphs": 40,
+   "cited_in": [
+    "D39-P002",
+    "D39-P019",
+    "D39-P038"
+   ]
+  },
+  {
+   "id": "D40",
+   "source": "PMC3644861",
+   "year": "2012",
+   "title": "Emerging infectious agents and the nation's blood supply: responding to potential threats in the 21st century",
+   "reference_label": "44",
+   "paragraphs": 81,
+   "cited_in": []
+  },
+  {
+   "id": "D41",
+   "source": "PMC3466230",
+   "year": "2012",
+   "title": "No Biological Evidence of XMRV Infection in Cervical Smears from HIV/ HPV Positive and Negative Kenyan Women",
+   "reference_label": "1",
+   "paragraphs": 31,
+   "cited_in": [
+    "D41-P004",
+    "D41-P005"
+   ]
+  },
+  {
+   "id": "D42",
+   "source": "PMC7106550",
+   "year": "2012",
+   "title": "Extraneous agent detection in vaccines − A review of technical aspects",
+   "reference_label": "14",
+   "paragraphs": 41,
+   "cited_in": [
+    "D42-P013"
+   ]
+  },
+  {
+   "id": "D43",
+   "source": "PMC3407105",
+   "year": "2012",
+   "title": "XMRV Induces Cell Migration, Cytokine Expression and Tumor Angiogenesis: Are 22Rv1 Cells a Suitable Prostate Cancer Model?",
+   "reference_label": "8",
+   "paragraphs": 50,
+   "cited_in": [
+    "D43-P005",
+    "D43-P041"
+   ]
+  },
+  {
+   "id": "D44",
+   "source": "PMC3423011",
+   "year": "2012",
+   "title": "Moloney murine leukemia virus glyco-gag facilitates xenotropic murine leukemia virus-related virus replication through human APOBEC3-independent mechanisms",
+   "reference_label": "20",
+   "paragraphs": 54,
+   "cited_in": [
+    "D44-P005",
+    "D44-P006",
+    "D44-P007",
+    "D44-P044"
+   ]
+  },
+  {
+   "id": "D45",
+   "source": "PMC3306368",
+   "year": "2012",
+   "title": "Identification of XMRV Infection-Associated microRNAs in Four Cell Types in Culture",
+   "reference_label": "1",
+   "paragraphs": 33,
+   "cited_in": [
+    "D45-P005"
+   ]
+  },
+  {
+   "id": "D46",
+   "source": "PMC3357399",
+   "year": "2012",
+   "title": "Sensitivity of PCR Assays for Murine Gammaretroviruses and Mouse Contamination in Human Blood Samples",
+   "reference_label": "19",
+   "paragraphs": 59,
+   "cited_in": [
+    "D46-P049",
+    "D46-P050"
+   ]
+  },
+  {
+   "id": "D47",
+   "source": "PMC3314598",
+   "year": "2012",
+   "title": "No Evidence for Infection of UK Prostate Cancer Patients with XMRV, BK Virus, Trichomonas vaginalis or Human Papilloma Viruses",
+   "reference_label": "2",
+   "paragraphs": 28,
+   "cited_in": [
+    "D47-P003",
+    "D47-P007",
+    "D47-P015",
+    "D47-P024"
+   ]
+  },
+  {
+   "id": "D48",
+   "source": "PMC3475449",
+   "year": "2012",
+   "title": "Crystal structure of xenotropic murine leukaemia virus-related virus (XMRV) ribonuclease H",
+   "reference_label": "1",
+   "paragraphs": 30,
+   "cited_in": [
+    "D48-P002"
+   ]
+  },
+  {
+   "id": "D49",
+   "source": "PMC3313918",
+   "year": "2012",
+   "title": "Membrane Fusion and Cell Entry of XMRV Are pH-Independent and Modulated by the Envelope Glycoprotein's Cytoplasmic Tail",
+   "reference_label": "27",
+   "paragraphs": 43,
+   "cited_in": [
+    "D49-P004"
+   ]
+  },
+  {
+   "id": "D50",
+   "source": "PMC7102772",
+   "year": "2012",
+   "title": "Metagenomics and future perspectives in virus discovery",
+   "reference_label": "44",
+   "paragraphs": 49,
+   "cited_in": [
+    "D50-P016"
+   ]
+  },
+  {
+   "id": "D51",
+   "source": "PMC3376128",
+   "year": "2012",
+   "title": "Zinc-Finger Antiviral Protein Inhibits XMRV Infection",
+   "reference_label": "8",
+   "paragraphs": 77,
+   "cited_in": [
+    "D51-P007"
+   ]
+  },
+  {
+   "id": "D52",
+   "source": "PMC7110547",
+   "year": "2011",
+   "title": "Metagenomics and the molecular identification of novel viruses",
+   "reference_label": "100",
+   "paragraphs": 41,
+   "cited_in": [
+    "D52-P010"
+   ]
+  },
+  {
+   "id": "D53",
+   "source": "PMC3445615",
+   "year": "2012",
+   "title": "In-Depth Investigation of Archival and Prospectively Collected Samples Reveals No Evidence for XMRV Infection in Prostate Cancer",
+   "reference_label": "1",
+   "paragraphs": 50,
+   "cited_in": [
+    "D53-P002",
+    "D53-P003",
+    "D53-P004",
+    "D53-P006",
+    "D53-P007",
+    "D53-P010",
+    "D53-P016",
+    "D53-P018",
+    "D53-P019",
+    "D53-P024",
+    "D53-P025",
+    "D53-P026",
+    "D53-P027",
+    "D53-P029",
+    "D53-P030",
+    "D53-P034",
+    "D53-P036"
+   ]
+  },
+  {
+   "id": "D54",
+   "source": "PMC3353987",
+   "year": "2012",
+   "title": "No Biological Evidence of XMRV in Blood or Prostatic Fluid from Prostate Cancer Patients",
+   "reference_label": "1",
+   "paragraphs": 26,
+   "cited_in": [
+    "D54-P004",
+    "D54-P006",
+    "D54-P007",
+    "D54-P016"
+   ]
+  },
+  {
+   "id": "D55",
+   "source": "PMC3353939",
+   "year": "2012",
+   "title": "Susceptibility of Human Lymphoid Tissue Cultured ex vivo to Xenotropic Murine Leukemia Virus-Related Virus (XMRV) Infection",
+   "reference_label": "1",
+   "paragraphs": 45,
+   "cited_in": [
+    "D55-P004"
+   ]
+  },
+  {
+   "id": "D56",
+   "source": "PMC3439922",
+   "year": "2012",
+   "title": "Regulation of p21/CIP1/WAF-1 mediated cell-cycle arrest by RNase L and tristetraprolin, and involvement of AU-rich elements",
+   "reference_label": "32",
+   "paragraphs": 43,
+   "cited_in": [
+    "D56-P036"
+   ]
+  },
+  {
+   "id": "D57",
+   "source": "PMC3081078",
+   "year": "2011",
+   "title": "Lipopolysaccharide stress induces cell-type specific production of murine leukemia virus type-endogenous retroviral virions in primary lymphoid cells",
+   "reference_label": "46",
+   "paragraphs": 32,
+   "cited_in": [
+    "D57-P015"
+   ]
+  },
+  {
+   "id": "D58",
+   "source": "PMC3282701",
+   "year": "2012",
+   "title": "Multiple Sources of Contamination in Samples from Patients Reported to Have XMRV Infection",
+   "reference_label": "1",
+   "paragraphs": 29,
+   "cited_in": [
+    "D58-P002"
+   ]
+  },
+  {
+   "id": "D59",
+   "source": "PMC3482229",
+   "year": "2012",
+   "title": "Cholesterol Depletion Inactivates XMRV and Leads to Viral Envelope Protein Release from Virions: Evidence for Role of Cholesterol in XMRV Infection",
+   "reference_label": "21",
+   "paragraphs": 36,
+   "cited_in": [
+    "D59-P004"
+   ]
+  },
+  {
+   "id": "D60",
+   "source": "PMC3353988",
+   "year": "2012",
+   "title": "Absence of XMRV and Closely Related Viruses in Primary Prostate Cancer Tissues Used to Derive the XMRV-Infected Cell Line 22Rv1",
+   "reference_label": "1",
+   "paragraphs": 48,
+   "cited_in": [
+    "D60-P002",
+    "D60-P003",
+    "D60-P036",
+    "D60-P045",
+    "D60-P046"
+   ]
+  }
+ ],
+ "long_context": {
+  "input_tokens_est": 814055,
+  "calls": 1,
+  "max_tokens": 90000,
+  "expected_usd": 0.1143,
+  "ceiling_usd": 0.1454
+ },
+ "baseline": {
+  "input_tokens_est": 371204,
+  "calls": 60,
+  "expected_usd": 0.1807,
+  "ceiling_usd": 0.7327,
+  "citing_paragraphs_total": 112,
+  "citing_paragraphs_missed_by_retriever": 45,
+  "per_paper": {
+   "D01": {
+    "truth": [
+     "D01-P018"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D02": {
+    "truth": [
+     "D02-P006",
+     "D02-P013"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D03": {
+    "truth": [
+     "D03-P014",
+     "D03-P052"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D04": {
+    "truth": [
+     "D04-P009",
+     "D04-P015",
+     "D04-P031"
+    ],
+    "missed": [
+     "D04-P015"
+    ],
+    "recall": 0.6666666666666666
+   },
+   "D05": {
+    "truth": [
+     "D05-P014"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D06": {
+    "truth": [
+     "D06-P004"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D07": {
+    "truth": [
+     "D07-P009"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D08": {
+    "truth": [
+     "D08-P006"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D09": {
+    "truth": [
+     "D09-P012"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D10": {
+    "truth": [],
+    "missed": [],
+    "recall": null
+   },
+   "D11": {
+    "truth": [
+     "D11-P020"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D12": {
+    "truth": [
+     "D12-P035"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D13": {
+    "truth": [
+     "D13-P027"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D14": {
+    "truth": [
+     "D14-P009"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D15": {
+    "truth": [
+     "D15-P010"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D16": {
+    "truth": [
+     "D16-P025"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D17": {
+    "truth": [
+     "D17-P032"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D18": {
+    "truth": [
+     "D18-P002"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D19": {
+    "truth": [
+     "D19-P022"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D20": {
+    "truth": [
+     "D20-P011"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D21": {
+    "truth": [
+     "D21-P006"
+    ],
+    "missed": [
+     "D21-P006"
+    ],
+    "recall": 0.0
+   },
+   "D22": {
+    "truth": [
+     "D22-P002"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D23": {
+    "truth": [
+     "D23-P002",
+     "D23-P022",
+     "D23-P045"
+    ],
+    "missed": [
+     "D23-P022"
+    ],
+    "recall": 0.6666666666666666
+   },
+   "D24": {
+    "truth": [
+     "D24-P021",
+     "D24-P046",
+     "D24-P048"
+    ],
+    "missed": [
+     "D24-P021",
+     "D24-P046"
+    ],
+    "recall": 0.3333333333333333
+   },
+   "D25": {
+    "truth": [
+     "D25-P004",
+     "D25-P005",
+     "D25-P030"
+    ],
+    "missed": [
+     "D25-P005",
+     "D25-P030"
+    ],
+    "recall": 0.3333333333333333
+   },
+   "D26": {
+    "truth": [
+     "D26-P006",
+     "D26-P011",
+     "D26-P018"
+    ],
+    "missed": [
+     "D26-P011",
+     "D26-P018"
+    ],
+    "recall": 0.3333333333333333
+   },
+   "D27": {
+    "truth": [
+     "D27-P029"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D28": {
+    "truth": [
+     "D28-P004",
+     "D28-P013"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D29": {
+    "truth": [
+     "D29-P050"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D30": {
+    "truth": [
+     "D30-P003"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D31": {
+    "truth": [
+     "D31-P022"
+    ],
+    "missed": [
+     "D31-P022"
+    ],
+    "recall": 0.0
+   },
+   "D32": {
+    "truth": [
+     "D32-P010",
+     "D32-P013",
+     "D32-P015",
+     "D32-P020"
+    ],
+    "missed": [
+     "D32-P013",
+     "D32-P020"
+    ],
+    "recall": 0.5
+   },
+   "D33": {
+    "truth": [
+     "D33-P005"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D34": {
+    "truth": [
+     "D34-P005",
+     "D34-P006",
+     "D34-P025",
+     "D34-P027",
+     "D34-P030"
+    ],
+    "missed": [
+     "D34-P006",
+     "D34-P027",
+     "D34-P030"
+    ],
+    "recall": 0.4
+   },
+   "D35": {
+    "truth": [
+     "D35-P005"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D36": {
+    "truth": [
+     "D36-P009"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D37": {
+    "truth": [
+     "D37-P028"
+    ],
+    "missed": [
+     "D37-P028"
+    ],
+    "recall": 0.0
+   },
+   "D38": {
+    "truth": [
+     "D38-P012"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D39": {
+    "truth": [
+     "D39-P002",
+     "D39-P019",
+     "D39-P038"
+    ],
+    "missed": [
+     "D39-P019",
+     "D39-P038"
+    ],
+    "recall": 0.3333333333333333
+   },
+   "D40": {
+    "truth": [],
+    "missed": [],
+    "recall": null
+   },
+   "D41": {
+    "truth": [
+     "D41-P004",
+     "D41-P005"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D42": {
+    "truth": [
+     "D42-P013"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D43": {
+    "truth": [
+     "D43-P005",
+     "D43-P041"
+    ],
+    "missed": [
+     "D43-P041"
+    ],
+    "recall": 0.5
+   },
+   "D44": {
+    "truth": [
+     "D44-P005",
+     "D44-P006",
+     "D44-P007",
+     "D44-P044"
+    ],
+    "missed": [
+     "D44-P006",
+     "D44-P007",
+     "D44-P044"
+    ],
+    "recall": 0.25
+   },
+   "D45": {
+    "truth": [
+     "D45-P005"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D46": {
+    "truth": [
+     "D46-P049",
+     "D46-P050"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D47": {
+    "truth": [
+     "D47-P003",
+     "D47-P007",
+     "D47-P015",
+     "D47-P024"
+    ],
+    "missed": [
+     "D47-P015",
+     "D47-P024"
+    ],
+    "recall": 0.5
+   },
+   "D48": {
+    "truth": [
+     "D48-P002"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D49": {
+    "truth": [
+     "D49-P004"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D50": {
+    "truth": [
+     "D50-P016"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D51": {
+    "truth": [
+     "D51-P007"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D52": {
+    "truth": [
+     "D52-P010"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D53": {
+    "truth": [
+     "D53-P002",
+     "D53-P003",
+     "D53-P004",
+     "D53-P006",
+     "D53-P007",
+     "D53-P010",
+     "D53-P016",
+     "D53-P018",
+     "D53-P019",
+     "D53-P024",
+     "D53-P025",
+     "D53-P026",
+     "D53-P027",
+     "D53-P029",
+     "D53-P030",
+     "D53-P034",
+     "D53-P036"
+    ],
+    "missed": [
+     "D53-P003",
+     "D53-P004",
+     "D53-P007",
+     "D53-P010",
+     "D53-P016",
+     "D53-P018",
+     "D53-P019",
+     "D53-P024",
+     "D53-P025",
+     "D53-P026",
+     "D53-P027",
+     "D53-P029",
+     "D53-P030",
+     "D53-P034",
+     "D53-P036"
+    ],
+    "recall": 0.11764705882352941
+   },
+   "D54": {
+    "truth": [
+     "D54-P004",
+     "D54-P006",
+     "D54-P007",
+     "D54-P016"
+    ],
+    "missed": [
+     "D54-P004",
+     "D54-P007"
+    ],
+    "recall": 0.5
+   },
+   "D55": {
+    "truth": [
+     "D55-P004"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D56": {
+    "truth": [
+     "D56-P036"
+    ],
+    "missed": [
+     "D56-P036"
+    ],
+    "recall": 0.0
+   },
+   "D57": {
+    "truth": [
+     "D57-P015"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D58": {
+    "truth": [
+     "D58-P002"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D59": {
+    "truth": [
+     "D59-P004"
+    ],
+    "missed": [],
+    "recall": 1.0
+   },
+   "D60": {
+    "truth": [
+     "D60-P002",
+     "D60-P003",
+     "D60-P036",
+     "D60-P045",
+     "D60-P046"
+    ],
+    "missed": [
+     "D60-P003",
+     "D60-P036",
+     "D60-P046"
+    ],
+    "recall": 0.4
+   }
+  }
+ }
+}

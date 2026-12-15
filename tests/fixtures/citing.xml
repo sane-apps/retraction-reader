@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article xmlns:xlink="http://www.w3.org/1999/xlink">
+<front><article-meta>
+<article-id pub-id-type="doi">10.9999/citing.1</article-id>
+<title-group><article-title>A made-up study of glowing mice</article-title></title-group>
+<pub-date><year>2015</year></pub-date>
+<abstract><p>We tested whether glowing mice live longer. This paper is invented for a unit test.</p></abstract>
+</article-meta></front>
+<body>
+<sec><title>Introduction</title>
+<p>Glowing mice were first reported to cure many diseases <xref ref-type="bibr" rid="R2">2</xref>, which motivated this study.</p>
+<p>Several groups studied mice in general (<xref ref-type="bibr" rid="R1">1</xref>&#x2013;<xref ref-type="bibr" rid="R3">3</xref>).</p>
+</sec>
+<sec><title>Methods</title>
+<p>We used the same injection protocol and primers as the original report <xref ref-type="bibr" rid="R2">2</xref>.</p>
+<p>Housing followed standard guidance <xref ref-type="bibr" rid="R3">3</xref>.</p>
+</sec>
+<sec><title>Discussion</title>
+<p>Our signal disappeared after we found contamination in our own lab, much like problems reported by others.</p>
+</sec>
+</body>
+<back><ref-list>
+<ref id="R1"><label>1</label><element-citation><person-group><name><surname>Alpha</surname><given-names>A</given-names></name></person-group><article-title>Ordinary one</article-title><source>J Mice</source><year>2001</year><pub-id pub-id-type="doi">10.9999/ok.1</pub-id><pub-id pub-id-type="pmid">101</pub-id></element-citation></ref>
+<ref id="R2"><label>2</label><element-citation><person-group><name><surname>Beta</surname><given-names>B</given-names></name></person-group><article-title>Glowing mice cure everything</article-title><source>J Mice</source><year>2010</year><pub-id pub-id-type="doi">10.9999/bad.2</pub-id><pub-id pub-id-type="pmid">102</pub-id><related-article related-article-type="retraction-forward" ext-link-type="pmc" xlink:href="PMC1"/></element-citation></ref>
+<ref id="R3"><label>3</label><element-citation><person-group><name><surname>Gamma</surname><given-names>C</given-names></name></person-group><article-title>Ordinary three</article-title><source>J Mice</source><year>2003</year><pub-id pub-id-type="doi">10.9999/ok.3</pub-id><pub-id pub-id-type="pmid">103</pub-id></element-citation></ref>
+</ref-list></back>
+</article>

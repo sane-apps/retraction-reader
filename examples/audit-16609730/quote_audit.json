@@ -1,0 +1,14 @@
+{
+ "long": {
+  "exact": 87,
+  "near": 11,
+  "other_para": 1,
+  "not_found": 4
+ },
+ "baseline": {
+  "exact": 64,
+  "near": 3,
+  "other_para": 3,
+  "not_found": 4
+ }
+}

@@ -1,0 +1,10 @@
+LONG (55.2s):
+  RW1: overall=not_cited_in_text citations=3 verbatim quotes=3 recall vs PMC tags=100%
+  RW2: overall=not_cited_in_text citations=1 verbatim quotes=1 recall vs PMC tags=100%
+
+BASELINE (84.0s):
+  RW1: overall=not_cited_in_text citations=4 verbatim quotes=4 recall vs PMC tags=67%
+  RW2: overall=aware citations=1 verbatim quotes=1 recall vs PMC tags=100%
+
+Actual cost from usage: $0.01388. Full results: results/PMC4700873/results.json
+exit=0

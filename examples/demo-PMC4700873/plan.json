@@ -1,0 +1,125 @@
+{
+ "paper": {
+  "source": "PMC4700873",
+  "title": "Xenotropic Murine Leukemia Virus-Related Virus and RNase L R462Q Variants in Iranian Patients With Sporadic Prostate Cancer",
+  "year": "2015",
+  "doi": "10.5812/ircmj.19439",
+  "paragraphs": 36,
+  "references": 36,
+  "has_ground_truth": true,
+  "other_cited_fulltexts_loaded": []
+ },
+ "retracted_works": [
+  {
+   "work_id": "RW1",
+   "reference_label": "19",
+   "title": "Identification of a novel Gammaretrovirus in prostate tumors of patients homozygous for R462Q RNASEL variant.",
+   "doi": "10.1371/journal.ppat.0020025",
+   "retraction_date": "2012-09-18",
+   "evidence": [
+    "PubMed/Europe PMC: 'Retracted Publication'",
+    "Crossref/Retraction Watch: retraction",
+    "Crossref (publisher): retraction"
+   ],
+   "notice": "Europe PMC open-access full text (PMC3445601)",
+   "text": "open-access full text (PMC1434790)",
+   "license": "cc by",
+   "cited_in_paragraphs": [
+    "P009",
+    "P015",
+    "P031"
+   ]
+  },
+  {
+   "work_id": "RW2",
+   "reference_label": "22",
+   "title": "XMRV is present in malignant prostatic epithelium and is associated with prostate cancer, especially high-grade tumors.",
+   "doi": "10.1073/pnas.0906922106",
+   "retraction_date": "2014-08-11",
+   "evidence": [
+    "PubMed/Europe PMC: 'Retracted Publication'",
+    "Crossref/Retraction Watch: retraction",
+    "Crossref (publisher): retraction"
+   ],
+   "notice": "metadata only",
+   "text": "abstract only (full text not open access)",
+   "license": "",
+   "cited_in_paragraphs": [
+    "P009"
+   ]
+  }
+ ],
+ "pricing": {
+  "model": "subq-savant-1.4",
+  "usd_per_1M_in": 0.1,
+  "usd_per_1M_out": 0.5,
+  "safety_margin": 1.15,
+  "expected_output_tokens_per_call": 4000,
+  "max_tokens_per_call": 20000
+ },
+ "long_context": {
+  "input_tokens_est": 22330,
+  "calls": 1,
+  "expected_usd": 0.0049,
+  "ceiling_usd": 0.0141
+ },
+ "baseline": {
+  "input_tokens_est": 10175,
+  "calls": 2,
+  "expected_usd": 0.0058,
+  "ceiling_usd": 0.0242,
+  "top_k_paper": 6,
+  "top_k_work": 4,
+  "chunk_tokens": 400,
+  "per_call_input_tokens_est": [
+   6128,
+   4047
+  ],
+  "retrieval": {
+   "RW1": {
+    "reference": "19",
+    "ground_truth_paragraphs": [
+     "P009",
+     "P015",
+     "P031"
+    ],
+    "retrieved_paper_paragraphs": [
+     "P009",
+     "P031"
+    ],
+    "retrieval_recall": 0.6666666666666666,
+    "retrieved_chunks": [
+     "C15:references",
+     "C3:paper",
+     "C10:paper",
+     "C14:references",
+     "C16:references",
+     "C12:paper",
+     "C17:RW1",
+     "C21:RW1",
+     "C20:RW1",
+     "C22:RW1"
+    ]
+   },
+   "RW2": {
+    "reference": "22",
+    "ground_truth_paragraphs": [
+     "P009"
+    ],
+    "retrieved_paper_paragraphs": [
+     "P009"
+    ],
+    "retrieval_recall": 1.0,
+    "retrieved_chunks": [
+     "C15:references",
+     "C3:paper",
+     "C11:paper",
+     "C1:paper",
+     "C8:paper",
+     "C13:paper",
+     "C47:RW2"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,31 @@
+Loading PMC4460021 ...
+Checking references against Crossref (Retraction Watch data) and Europe PMC ...
+  retracted: [26] Identification of a novel Gammaretrovirus in prostate tumors of patients homozyg (PubMed/Europe PMC: 'Retracted Publication'; Crossref/Retraction Watch: retraction; Crossref (publisher): retraction)
+  retracted: [27] RETRACTED: Detection of an infectious retrovirus, XMRV, in blood cells of patien (PubMed/Europe PMC: 'Retracted Publication'; Crossref/Retraction Watch: retraction)
+
+Paper: Identification of Pathogen Signatures in Prostate Cancer Using RNA-seq (2015) 10.1371/journal.pone.0128955
+  57 paragraphs, 66 references
+
+Retracted works cited: 2
+  RW1 = ref [26] Identification of a novel Gammaretrovirus in prostate tumors of patients homozygous for R4
+      retracted 2012-09-18; flagged by PubMed/Europe PMC: 'Retracted Publication'; Crossref/Retraction Watch: retraction; Crossref (publisher): retraction
+      notice: Europe PMC open-access full text (PMC3445601); paper text: open-access full text (PMC1434790)
+      cited in paragraphs (PMC tags, hidden from the model): P009
+  RW2 = ref [27] RETRACTED: Detection of an infectious retrovirus, XMRV, in blood cells of patients with ch
+      retracted 2011-12-23; flagged by PubMed/Europe PMC: 'Retracted Publication'; Crossref/Retraction Watch: retraction
+      notice: Europe PMC abstract field; paper text: abstract only (full text not open access)
+      cited in paragraphs (PMC tags, hidden from the model): P009
+
+LONG CONTEXT (one Savant call, whole paper + every dossier):
+  input ~27,141 tokens (estimate, ~4 chars/token)
+  cost: expected $0.0054, ceiling $0.0146
+
+RETRIEVAL BASELINE (top-6 citing-paper + top-4 retracted-work chunks of ~400 tokens, one call per work):
+  input ~8,830 tokens over 2 calls
+  cost: expected $0.0056, ceiling $0.0240
+  RW1: retriever handed over 1/1 citing paragraphs (recall 100%) -> missing none
+  RW2: retriever handed over 1/1 citing paragraphs (recall 100%) -> missing none
+
+Prompts and plan saved in examples/demo-PMC4460021/ (network calls this run: 0)
+
+DRY RUN: nothing was sent to SubQ. Add --live to run it.

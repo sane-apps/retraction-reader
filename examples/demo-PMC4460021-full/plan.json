@@ -1,0 +1,133 @@
+{
+ "paper": {
+  "source": "PMC4460021",
+  "title": "Identification of Pathogen Signatures in Prostate Cancer Using RNA-seq",
+  "year": "2015",
+  "doi": "10.1371/journal.pone.0128955",
+  "paragraphs": 57,
+  "references": 66,
+  "has_ground_truth": true,
+  "other_cited_fulltexts_loaded": [
+   "4",
+   "11",
+   "40",
+   "41",
+   "43",
+   "45",
+   "48",
+   "49",
+   "56",
+   "60",
+   "62",
+   "65",
+   "66"
+  ]
+ },
+ "retracted_works": [
+  {
+   "work_id": "RW1",
+   "reference_label": "26",
+   "title": "Identification of a novel Gammaretrovirus in prostate tumors of patients homozygous for R462Q RNASEL variant.",
+   "doi": "10.1371/journal.ppat.0020025",
+   "retraction_date": "2012-09-18",
+   "evidence": [
+    "PubMed/Europe PMC: 'Retracted Publication'",
+    "Crossref/Retraction Watch: retraction",
+    "Crossref (publisher): retraction"
+   ],
+   "notice": "Europe PMC open-access full text (PMC3445601)",
+   "text": "open-access full text (PMC1434790)",
+   "license": "cc by",
+   "cited_in_paragraphs": [
+    "P009"
+   ]
+  },
+  {
+   "work_id": "RW2",
+   "reference_label": "27",
+   "title": "RETRACTED: Detection of an infectious retrovirus, XMRV, in blood cells of patients with chronic fatigue syndrome.",
+   "doi": "10.1126/science.1179052",
+   "retraction_date": "2011-12-23",
+   "evidence": [
+    "PubMed/Europe PMC: 'Retracted Publication'",
+    "Crossref/Retraction Watch: retraction"
+   ],
+   "notice": "Europe PMC abstract field",
+   "text": "abstract only (full text not open access)",
+   "license": "",
+   "cited_in_paragraphs": [
+    "P009"
+   ]
+  }
+ ],
+ "pricing": {
+  "model": "subq-savant-1.4",
+  "usd_per_1M_in": 0.1,
+  "usd_per_1M_out": 0.5,
+  "safety_margin": 1.15,
+  "expected_output_tokens_per_call": 4000,
+  "max_tokens_per_call": 20000
+ },
+ "long_context": {
+  "input_tokens_est": 110373,
+  "calls": 1,
+  "expected_usd": 0.015,
+  "ceiling_usd": 0.0242
+ },
+ "baseline": {
+  "input_tokens_est": 8830,
+  "calls": 2,
+  "expected_usd": 0.0056,
+  "ceiling_usd": 0.024,
+  "top_k_paper": 6,
+  "top_k_work": 4,
+  "chunk_tokens": 400,
+  "per_call_input_tokens_est": [
+   5225,
+   3605
+  ],
+  "retrieval": {
+   "RW1": {
+    "reference": "26",
+    "ground_truth_paragraphs": [
+     "P009"
+    ],
+    "retrieved_paper_paragraphs": [
+     "P009"
+    ],
+    "retrieval_recall": 1.0,
+    "retrieved_chunks": [
+     "C29:references",
+     "C23:paper",
+     "C25:paper",
+     "C21:paper",
+     "C32:references",
+     "C6:paper",
+     "C33:RW1",
+     "C37:RW1",
+     "C36:RW1",
+     "C34:RW1"
+    ]
+   },
+   "RW2": {
+    "reference": "27",
+    "ground_truth_paragraphs": [
+     "P009"
+    ],
+    "retrieved_paper_paragraphs": [
+     "P009"
+    ],
+    "retrieval_recall": 1.0,
+    "retrieved_chunks": [
+     "C29:references",
+     "C6:paper",
+     "C32:references",
+     "C25:paper",
+     "C21:paper",
+     "C1:paper",
+     "C63:RW2"
+    ]
+   }
+  }
+ }
+}

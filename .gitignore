@@ -1,0 +1,7 @@
+.cache/
+results/
+out/
+__pycache__/
+*.pyc
+# Full prompts contain third-party article text (various licenses); regenerate them locally.
+examples/**/prompt_*.json

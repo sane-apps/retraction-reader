@@ -1,0 +1,770 @@
+{
+ "long_context_all_calls": {
+  "paragraphs_truth": 112,
+  "paragraphs_found": 94,
+  "extra_paragraphs": 6,
+  "quotes": 103,
+  "quotes_verbatim": 87,
+  "papers": 60,
+  "papers_reported": 60,
+  "overall": {
+   "not_cited_in_text": 4,
+   "aware": 14,
+   "substantive": 15,
+   "passing": 27
+  },
+  "acknowledges_anywhere": 43,
+  "acknowledgement_quotes_verbatim": 37,
+  "papers_full_recall": 50,
+  "recall": 0.8392857142857143
+ },
+ "long_context_first_call_only": {
+  "paragraphs_truth": 112,
+  "paragraphs_found": 13,
+  "extra_paragraphs": 1,
+  "quotes": 14,
+  "quotes_verbatim": 13,
+  "papers": 60,
+  "papers_reported": 10,
+  "overall": {
+   "not_cited_in_text": 1,
+   "aware": 3,
+   "substantive": 2,
+   "passing": 4,
+   "missing": 50
+  },
+  "acknowledges_anywhere": 7,
+  "acknowledgement_quotes_verbatim": 7,
+  "papers_full_recall": 9,
+  "recall": 0.11607142857142858
+ },
+ "baseline": {
+  "paragraphs_truth": 112,
+  "paragraphs_found": 57,
+  "extra_paragraphs": 4,
+  "quotes": 74,
+  "quotes_verbatim": 64,
+  "papers": 60,
+  "papers_reported": 60,
+  "overall": {
+   "substantive": 10,
+   "aware": 18,
+   "not_cited_in_text": 23,
+   "passing": 9
+  },
+  "acknowledges_anywhere": 30,
+  "acknowledgement_quotes_verbatim": 11,
+  "papers_full_recall": 33,
+  "recall": 0.5089285714285714
+ },
+ "long_per_paper": {
+  "D01": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D02": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D03": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D04": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D05": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D06": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D07": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D08": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D09": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D10": {
+   "recall": null,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D11": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D12": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D13": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D14": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D15": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D16": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D17": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D18": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D19": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D20": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D21": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D22": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D23": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D24": {
+   "recall": 0.3333333333333333,
+   "missed": [
+    "D24-P021",
+    "D24-P046"
+   ],
+   "overall": "substantive"
+  },
+  "D25": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D26": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D27": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D28": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D29": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D30": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D31": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D32": {
+   "recall": 0.5,
+   "missed": [
+    "D32-P013",
+    "D32-P020"
+   ],
+   "overall": "aware"
+  },
+  "D33": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D34": {
+   "recall": 0.6,
+   "missed": [
+    "D34-P025",
+    "D34-P030"
+   ],
+   "overall": "aware"
+  },
+  "D35": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D36": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D37": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D38": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D39": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D40": {
+   "recall": null,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D41": {
+   "recall": 0.5,
+   "missed": [
+    "D41-P005"
+   ],
+   "overall": "passing"
+  },
+  "D42": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D43": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D44": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D45": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D46": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D47": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D48": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D49": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D50": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D51": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D52": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D53": {
+   "recall": 0.5294117647058824,
+   "missed": [
+    "D53-P006",
+    "D53-P007",
+    "D53-P019",
+    "D53-P024",
+    "D53-P025",
+    "D53-P029",
+    "D53-P034",
+    "D53-P036"
+   ],
+   "overall": "aware"
+  },
+  "D54": {
+   "recall": 0.75,
+   "missed": [
+    "D54-P007"
+   ],
+   "overall": "aware"
+  },
+  "D55": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D56": {
+   "recall": 0.0,
+   "missed": [
+    "D56-P036"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D57": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D58": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D59": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D60": {
+   "recall": 0.8,
+   "missed": [
+    "D60-P036"
+   ],
+   "overall": "aware"
+  }
+ },
+ "baseline_per_paper": {
+  "D01": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D02": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D03": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D04": {
+   "recall": 0.3333333333333333,
+   "missed": [
+    "D04-P009",
+    "D04-P015"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D05": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D06": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D07": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D08": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D09": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D10": {
+   "recall": null,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D11": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D12": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D13": {
+   "recall": 0.0,
+   "missed": [
+    "D13-P027"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D14": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D15": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D16": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D17": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D18": {
+   "recall": 0.0,
+   "missed": [
+    "D18-P002"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D19": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D20": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D21": {
+   "recall": 0.0,
+   "missed": [
+    "D21-P006"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D22": {
+   "recall": 0.0,
+   "missed": [
+    "D22-P002"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D23": {
+   "recall": 0.6666666666666666,
+   "missed": [
+    "D23-P022"
+   ],
+   "overall": "aware"
+  },
+  "D24": {
+   "recall": 0.3333333333333333,
+   "missed": [
+    "D24-P021",
+    "D24-P046"
+   ],
+   "overall": "substantive"
+  },
+  "D25": {
+   "recall": 0.3333333333333333,
+   "missed": [
+    "D25-P005",
+    "D25-P030"
+   ],
+   "overall": "passing"
+  },
+  "D26": {
+   "recall": 0.3333333333333333,
+   "missed": [
+    "D26-P011",
+    "D26-P018"
+   ],
+   "overall": "aware"
+  },
+  "D27": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D28": {
+   "recall": 0.0,
+   "missed": [
+    "D28-P004",
+    "D28-P013"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D29": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D30": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D31": {
+   "recall": 0.0,
+   "missed": [
+    "D31-P022"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D32": {
+   "recall": 0.5,
+   "missed": [
+    "D32-P013",
+    "D32-P020"
+   ],
+   "overall": "aware"
+  },
+  "D33": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D34": {
+   "recall": 0.4,
+   "missed": [
+    "D34-P006",
+    "D34-P027",
+    "D34-P030"
+   ],
+   "overall": "aware"
+  },
+  "D35": {
+   "recall": 0.0,
+   "missed": [
+    "D35-P005"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D36": {
+   "recall": 0.0,
+   "missed": [
+    "D36-P009"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D37": {
+   "recall": 0.0,
+   "missed": [
+    "D37-P028"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D38": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D39": {
+   "recall": 0.3333333333333333,
+   "missed": [
+    "D39-P019",
+    "D39-P038"
+   ],
+   "overall": "aware"
+  },
+  "D40": {
+   "recall": null,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D41": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "substantive"
+  },
+  "D42": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D43": {
+   "recall": 0.5,
+   "missed": [
+    "D43-P041"
+   ],
+   "overall": "aware"
+  },
+  "D44": {
+   "recall": 0.0,
+   "missed": [
+    "D44-P005",
+    "D44-P006",
+    "D44-P007",
+    "D44-P044"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D45": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D46": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D47": {
+   "recall": 0.5,
+   "missed": [
+    "D47-P015",
+    "D47-P024"
+   ],
+   "overall": "substantive"
+  },
+  "D48": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "aware"
+  },
+  "D49": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D50": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D51": {
+   "recall": 0.0,
+   "missed": [
+    "D51-P007"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D52": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D53": {
+   "recall": 0.11764705882352941,
+   "missed": [
+    "D53-P003",
+    "D53-P004",
+    "D53-P007",
+    "D53-P010",
+    "D53-P016",
+    "D53-P018",
+    "D53-P019",
+    "D53-P024",
+    "D53-P025",
+    "D53-P026",
+    "D53-P027",
+    "D53-P029",
+    "D53-P030",
+    "D53-P034",
+    "D53-P036"
+   ],
+   "overall": "substantive"
+  },
+  "D54": {
+   "recall": 0.5,
+   "missed": [
+    "D54-P004",
+    "D54-P007"
+   ],
+   "overall": "substantive"
+  },
+  "D55": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D56": {
+   "recall": 0.0,
+   "missed": [
+    "D56-P036"
+   ],
+   "overall": "not_cited_in_text"
+  },
+  "D57": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D58": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "not_cited_in_text"
+  },
+  "D59": {
+   "recall": 1.0,
+   "missed": [],
+   "overall": "passing"
+  },
+  "D60": {
+   "recall": 0.4,
+   "missed": [
+    "D60-P003",
+    "D60-P036",
+    "D60-P046"
+   ],
+   "overall": "passing"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "long": {
+  "RW1": {
+   "overall": "not_cited_in_text",
+   "citations_reported": 3,
+   "quotes_verbatim": 3,
+   "ground_truth_paragraphs": [
+    "P009",
+    "P015",
+    "P031"
+   ],
+   "paragraphs_found": [
+    "P009",
+    "P015",
+    "P031"
+   ],
+   "recall": 1.0
+  },
+  "RW2": {
+   "overall": "not_cited_in_text",
+   "citations_reported": 1,
+   "quotes_verbatim": 1,
+   "ground_truth_paragraphs": [
+    "P009"
+   ],
+   "paragraphs_found": [
+    "P009"
+   ],
+   "recall": 1.0
+  }
+ },
+ "baseline": {
+  "RW1": {
+   "overall": "not_cited_in_text",
+   "citations_reported": 4,
+   "quotes_verbatim": 4,
+   "ground_truth_paragraphs": [
+    "P009",
+    "P015",
+    "P031"
+   ],
+   "paragraphs_found": [
+    "P009",
+    "P031"
+   ],
+   "recall": 0.6666666666666666
+  },
+  "RW2": {
+   "overall": "aware",
+   "citations_reported": 1,
+   "quotes_verbatim": 1,
+   "ground_truth_paragraphs": [
+    "P009"
+   ],
+   "paragraphs_found": [
+    "P009"
+   ],
+   "recall": 1.0
+  }
+ },
+ "cost_usd_at_assumed_list_price": 0.01388
+}

@@ -1,0 +1,18 @@
+Loading retracted work PMID 16609730 ...
+  Identification of a novel Gammaretrovirus in prostate tumors of patients homozygous for R462Q RNASEL
+  retracted 2012-09-18; flagged by PubMed/Europe PMC: 'Retracted Publication'; Crossref/Retraction Watch: retraction; Crossref (publisher): retraction
+Finding open-access papers that cite it ...
+  419 citing papers in PubMed
+  162 of them are open access; fetching up to 60
+  loaded 60 citing papers (~751,172 tokens)
+
+LONG CONTEXT: 1 Savant call with the retracted work + 60 full citing papers
+  input ~814,055 tokens (estimate); cost expected $0.1143, ceiling $0.1454
+
+RETRIEVAL BASELINE: 60 calls (one per paper, top-6 paper + top-4 retracted-work chunks)
+  input ~371,204 tokens; cost expected $0.1807, ceiling $0.7327
+  the retriever missed 45 of 112 paragraphs that cite the retracted work (60% recall), in 18 of 60 papers
+
+Prompts and plan saved in examples/audit-16609730/ (network calls this run: 0)
+
+DRY RUN: nothing was sent to SubQ. Add --live to run it.
